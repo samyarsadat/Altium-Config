@@ -10,7 +10,7 @@
 ----
 This repository contains certain Altium templates and configs that are common across my projects.
 
-It is meant to be included in a project's repository as a Git submodule.
+You can clone this repo locally and change Altium's template folder to the absolute path of `./templates`, and selectively add files from `./project_template` as Document Defaults.
 
 These files were extracted from the [ROS Robot Hardware repository](https://github.com/samyarsadat/ROS-Robot-Hardware).
 
