@@ -10,9 +10,11 @@
 ----
 This repository contains certain Altium templates and configs that are common across my projects.
 
-You can clone this repo locally and change Altium's template folder to the absolute path of `./templates`, and selectively add files from `./project_template` as Document Defaults.
+It also contains Design Reuse related files (such as Device Sheets, and if I create any, Schematic Snippets).
 
-These files were extracted from the [ROS Robot Hardware repository](https://github.com/samyarsadat/ROS-Robot-Hardware).
+You can clone this repo locally and change Altium's template folder to the absolute path of `./templates`, and selectively add files from `./project_templates/Default_Template` as Document Defaults.
+
+Many of these files were extracted from the [ROS Robot Hardware repository](https://github.com/samyarsadat/ROS-Robot-Hardware).
 
 <br>
 

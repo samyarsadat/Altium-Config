@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ExtensibleLibrary SerializerVersion="1.1.0.0" LibraryId="b235a9a5-d835-4b3f-8beb-98b5e2c6c93b" Version="1.1.0.0" xmlns="http://altium.com/ns/Data/ExtensibleLibraries">
+  <Types />
+  <TypeExtensions />
+  <Entities>
+    <Entity Id="f1490b63-b74e-bd1d-a98d-d26e8ffd96f6" TypeId="968469a9-c799-46e2-bc61-c05b2553ab48" RevisionId="d1339d57-00f9-4104-899c-3325ddf09009" RevisionDate="2026-12-31T15:43:42.0516123Z">
+      <Property Name="Solid" Type="DimValue" Dimension="Relative">70%</Property>
+      <Property Name="Color" Type="System.Windows.Media.Color, PresentationCore, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35">#FF008000</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">3.8</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">125C</Property>
+      <Property Name="Manufacturer" Type="String">Generic</Property>
+      <Property Name="Name" Type="String">Generic-SM-Green</Property>
+      <Property Name="Description" Type="String">LPI Solder Mask</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">0.03mm</Property>
+      <Property Name="Note" Type="String">Generic green LPI solder mask</Property>
+    </Entity>
+    <Entity Id="bc81143e-fe36-0559-a814-bbe8265f06a0" TypeId="e04a4e7f-10f0-42df-add7-587710efd89e" RevisionId="cd431334-a23c-410d-98fa-596873a0473d" RevisionDate="2026-12-31T15:43:42.0515202Z">
+      <Property Name="Constructions" Type="String">7628</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">48%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.4</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">140C</Property>
+      <Property Name="Manufacturer" Type="String">Generic</Property>
+      <Property Name="Name" Type="String">Generic-PP-4L-0.20mm</Property>
+      <Property Name="Description" Type="String">FR4 Prepreg</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">0.2mm</Property>
+      <Property Name="Note" Type="String">Generic 4L 7628 prepreg</Property>
+    </Entity>
+    <Entity Id="7b4ddc97-2490-50ac-cccd-f0da0cf2c305" TypeId="27d70fdc-4c4e-4774-bfac-7efbb48cde47" RevisionId="c1f98791-70a2-41f7-8b48-deb1c40f40db" RevisionDate="2026-12-31T15:43:42.0514338Z">
+      <Property Name="Constructions" Type="String">FR-4</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">45%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.6</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">140C</Property>
+      <Property Name="Manufacturer" Type="String">Generic</Property>
+      <Property Name="Name" Type="String">Generic-Core-4L-1.065mm</Property>
+      <Property Name="Description" Type="String">FR4</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">1.065mm</Property>
+      <Property Name="Note" Type="String">Generic 4L 1.6mm FR-4 core</Property>
+    </Entity>
+    <Entity Id="2bbbcc38-de99-2881-67b3-d33a83281156" TypeId="27d70fdc-4c4e-4774-bfac-7efbb48cde47" RevisionId="a9640f08-3990-497f-946d-568bdb5bb254" RevisionDate="2026-12-31T15:43:42.0513486Z">
+      <Property Name="Constructions" Type="String">FR-4</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">45%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.5</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">140C</Property>
+      <Property Name="Manufacturer" Type="String">Generic</Property>
+      <Property Name="Name" Type="String">Generic-Core-2L-1.50mm</Property>
+      <Property Name="Description" Type="String">FR4</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">1.5mm</Property>
+      <Property Name="Note" Type="String">Generic 2L 1.6mm FR-4 core</Property>
+    </Entity>
+    <Entity Id="0194999a-429d-3ee0-bf8d-145dc44347fd" TypeId="27d70fdc-4c4e-4774-bfac-7efbb48cde47" RevisionId="e8415470-8cb3-41d9-8cce-781276878101" RevisionDate="2026-12-31T15:43:42.0512633Z">
+      <Property Name="Constructions" Type="String">FR-4</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">45%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.6</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">140C</Property>
+      <Property Name="Manufacturer" Type="String">JLCPCB</Property>
+      <Property Name="Name" Type="String">JLC-Core-7628-1.065mm</Property>
+      <Property Name="Description" Type="String">FR4</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">1.065mm</Property>
+      <Property Name="Note" Type="String">JLCPCB JLC04161H-7628 4L core</Property>
+    </Entity>
+    <Entity Id="a0bfc478-14ba-bdb0-3e31-fda23aba6964" TypeId="27d70fdc-4c4e-4774-bfac-7efbb48cde47" RevisionId="61da3df3-7039-44ed-83ff-ba5f564a459a" RevisionDate="2026-12-31T15:43:42.0511749Z">
+      <Property Name="Constructions" Type="String">FR-4</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">45%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.6</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">140C</Property>
+      <Property Name="Manufacturer" Type="String">JLCPCB</Property>
+      <Property Name="Name" Type="String">JLC-Core-3313-1.265mm</Property>
+      <Property Name="Description" Type="String">FR4</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">1.265mm</Property>
+      <Property Name="Note" Type="String">JLCPCB JLC04161H-3313 4L core</Property>
+    </Entity>
+    <Entity Id="cdf518c8-9d20-445c-c154-e8eba49694ce" TypeId="27d70fdc-4c4e-4774-bfac-7efbb48cde47" RevisionId="e155a2ea-ad71-434b-8f52-271b6f966ec3" RevisionDate="2026-12-31T15:43:42.0510562Z">
+      <Property Name="Constructions" Type="String">FR-4</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">45%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.6</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">150C</Property>
+      <Property Name="Manufacturer" Type="String">PCBWay</Property>
+      <Property Name="Name" Type="String">PCBWay-Core-4L-1.030mm</Property>
+      <Property Name="Description" Type="String">FR4</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">1.03mm</Property>
+      <Property Name="Note" Type="String">PCBWay 4L 7628 core</Property>
+    </Entity>
+    <Entity Id="27f90c8c-ceab-3644-015a-e4e359e6db3d" TypeId="e04a4e7f-10f0-42df-add7-587710efd89e" RevisionId="cf53fcfd-182e-480f-b5bf-194b7414e630" RevisionDate="2026-12-31T15:43:42.0509704Z">
+      <Property Name="Constructions" Type="String">7628</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">48%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.4</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">140C</Property>
+      <Property Name="Manufacturer" Type="String">JLCPCB</Property>
+      <Property Name="Name" Type="String">JLC-PP-7628</Property>
+      <Property Name="Description" Type="String">FR4 Prepreg</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">0.2104mm</Property>
+      <Property Name="Note" Type="String">JLCPCB JLC04161H-7628 prepreg</Property>
+    </Entity>
+    <Entity Id="550cbf4b-5b6e-5fb2-232e-0e1d559ebd15" TypeId="e04a4e7f-10f0-42df-add7-587710efd89e" RevisionId="10500319-483a-43dd-be6c-fd445c9680a3" RevisionDate="2026-12-31T15:43:42.0508844Z">
+      <Property Name="Constructions" Type="String">3313</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">56%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.1</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">140C</Property>
+      <Property Name="Manufacturer" Type="String">JLCPCB</Property>
+      <Property Name="Name" Type="String">JLC-PP-3313</Property>
+      <Property Name="Description" Type="String">FR4 Prepreg</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">0.0994mm</Property>
+      <Property Name="Note" Type="String">JLCPCB JLC04161H-3313 prepreg</Property>
+    </Entity>
+    <Entity Id="668151cf-bdf6-c6f2-7a48-abccda3c075a" TypeId="e04a4e7f-10f0-42df-add7-587710efd89e" RevisionId="0c4a66a5-a48d-445f-8013-c62ce51e7214" RevisionDate="2026-12-31T15:43:42.0507950Z">
+      <Property Name="Constructions" Type="String">7628</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">48%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.74</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">150C</Property>
+      <Property Name="Manufacturer" Type="String">PCBWay</Property>
+      <Property Name="Name" Type="String">PCBWay-PP-7628-70pctCu</Property>
+      <Property Name="Description" Type="String">FR4 Prepreg</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">0.1855mm</Property>
+      <Property Name="Note" Type="String">PCBWay 4L 7628 prepreg (70% inner residual Cu)</Property>
+    </Entity>
+    <Entity Id="8e0267e5-a421-d12e-99b2-d44696a56a11" TypeId="e04a4e7f-10f0-42df-add7-587710efd89e" RevisionId="13def963-1e5d-44a7-b327-9d9ad970859a" RevisionDate="2026-12-31T15:43:42.0507035Z">
+      <Property Name="Constructions" Type="String">7628</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">48%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.74</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">150C</Property>
+      <Property Name="Manufacturer" Type="String">PCBWay</Property>
+      <Property Name="Name" Type="String">PCBWay-PP-7628-50pctCu</Property>
+      <Property Name="Description" Type="String">FR4 Prepreg</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">0.1785mm</Property>
+      <Property Name="Note" Type="String">PCBWay 4L 7628 prepreg (50% inner residual Cu)</Property>
+    </Entity>
+    <Entity Id="bfee33ca-5e04-4bd1-e500-aa4e4fb12aa9" TypeId="e04a4e7f-10f0-42df-add7-587710efd89e" RevisionId="7de88739-a1f0-40e7-bb98-4eda6270562b" RevisionDate="2026-12-31T15:43:42.0506003Z">
+      <Property Name="Constructions" Type="String">7628</Property>
+      <Property Name="Resin" Type="DimValue" Dimension="Relative">48%</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">4.74</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">150C</Property>
+      <Property Name="Manufacturer" Type="String">PCBWay</Property>
+      <Property Name="Name" Type="String">PCBWay-PP-7628-30pctCu</Property>
+      <Property Name="Description" Type="String">FR4 Prepreg</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">0.1715mm</Property>
+      <Property Name="Note" Type="String">PCBWay 4L 7628 prepreg (30% inner residual Cu)</Property>
+    </Entity>
+    <Entity Id="8dd69312-6d2f-417a-9950-2a4b753fcc6a" TypeId="968469a9-c799-46e2-bc61-c05b2553ab48" RevisionId="8ed5500e-93fc-4555-ba6e-82936139c76a" RevisionDate="2026-12-31T15:43:42.0505104Z">
+      <Property Name="Solid" Type="DimValue" Dimension="Relative">70%</Property>
+      <Property Name="Color" Type="System.Windows.Media.Color, PresentationCore, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35">#FF000000</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">3.8</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">125C</Property>
+      <Property Name="Manufacturer" Type="String">Generic</Property>
+      <Property Name="Name" Type="String">Generic-SM-Black</Property>
+      <Property Name="Description" Type="String">LPI Solder Mask</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">0.03mm</Property>
+      <Property Name="Note" Type="String">Generic black LPI solder mask</Property>
+    </Entity>
+    <Entity Id="a8d22e45-7aa6-4508-af40-594b0ca8671a" TypeId="968469a9-c799-46e2-bc61-c05b2553ab48" RevisionId="3643c32f-c3d3-4cf0-b768-fc714e0abdc5" RevisionDate="2026-12-31T15:43:42.0504131Z">
+      <Property Name="Solid" Type="DimValue" Dimension="Relative">70%</Property>
+      <Property Name="Color" Type="System.Windows.Media.Color, PresentationCore, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35">#FFFF0000</Property>
+      <Property Name="Frequency" Type="DimValue" Dimension="Frequency">1GHz</Property>
+      <Property Name="DielectricConstant" Type="DimValue" Dimension="Dimensionless">3.8</Property>
+      <Property Name="LossTangent" Type="DimValue" Dimension="Dimensionless">0.02</Property>
+      <Property Name="GlassTransTemp" Type="String">125C</Property>
+      <Property Name="Manufacturer" Type="String">Generic</Property>
+      <Property Name="Name" Type="String">Generic-SM-Red</Property>
+      <Property Name="Description" Type="String">LPI Solder Mask</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">0.03mm</Property>
+      <Property Name="Note" Type="String">Generic red LPI solder mask</Property>
+    </Entity>
+    <Entity Id="0903b1b6-6e65-831c-0d1d-7a9588529149" TypeId="4be0915d-5b0d-4c59-8fae-d57f8650d474" RevisionId="9f690ba3-4b28-42bd-82f3-a3abbdd95998" RevisionDate="2026-12-31T15:43:42.0502555Z">
+      <Property Name="Weight" Type="DimValue" Dimension="Mass">0.5oz</Property>
+      <Property Name="Process" Type="String">ED</Property>
+      <Property Name="Manufacturer" Type="String">JLCPCB</Property>
+      <Property Name="Name" Type="String">JLC-Cu-0.5oz-Inner</Property>
+      <Property Name="Description" Type="String">Copper Foil</Property>
+      <Property Name="Thickness" Type="DimValue" Dimension="Length">0.0152mm</Property>
+      <Property Name="Note" Type="String">JLCPCB 4L inner 0.5oz (finished)</Property>
+    </Entity>
+  </Entities>
+  <EntityExtensions />
+</ExtensibleLibrary>
