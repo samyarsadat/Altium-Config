@@ -24,4 +24,4 @@ E-mail: samyarsadat@gigawhat.net
 
 <br>
 
-Copyright © 2026 Samyar Sadat Akhavi.
+Copyright © 2026-2027 Samyar Sadat Akhavi.
