@@ -9,7 +9,9 @@ param(
 
 $ErrorActionPreference = "Stop"
 
+$dest_dir = Join-Path $dest_dir $name
 $template_path = Join-Path $PSScriptRoot $template
+
 if (-not (Test-Path $template_path)) {
     throw "Template directory not found: $template_path"
 }
